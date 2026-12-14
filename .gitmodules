@@ -69,6 +69,10 @@
 [submodule "pdfsigner"]
 	path = pdfsigner
 	url = https://github.com/strategicprojects/pdfsigner
+[submodule "peabiru"]
+	path = peabiru
+	url = https://github.com/strategicprojects/peabiru-routing
+	subdir = r
 [submodule "pikchr"]
 	path = pikchr
 	url = https://github.com/strategicprojects/pikchr
