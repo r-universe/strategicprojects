@@ -95,6 +95,10 @@
 	path = s3pe
 	url = https://github.com/strategicprojects/s3pe
 	subdir = r
+[submodule "siopr"]
+	path = siopr
+	url = https://github.com/strategicprojects/siop
+	subdir = siopr
 [submodule "tantivyr"]
 	path = tantivyr
 	url = https://github.com/strategicprojects/tantivyr
